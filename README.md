@@ -6,8 +6,6 @@
 
 A studio for creating technical video lessons with React, TypeScript and Remotion. Draft a lesson from a template, sequence scenes on a timeline, preview the result, and render an MP4 on your machine.
 
-![Frame Academy studio](docs/studio.png)
-
 ### Run locally
 
 Use Node.js 22+ and npm:
@@ -32,8 +30,6 @@ Run `npm test` and `npm run typecheck` for focused checks. `src/lib/` holds the 
 **Студия обучающих видео на React, TypeScript и Remotion.**
 
 Frame Academy помогает автору превратить техническую тему в последовательный видеоурок: выбрать структуру, объяснить идею визуально, показать код, подготовить практику и получить MP4. Проект создан как демонстрация разработки инструментов для онлайн-образования.
-
-![Студия Frame Academy](docs/studio.png)
 
 ### Быстрый запуск
 
